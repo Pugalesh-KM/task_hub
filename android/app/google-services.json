@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "49575258385",
+    "firebase_url": "https://taskhub-b862c-default-rtdb.firebaseio.com",
+    "project_id": "taskhub-b862c",
+    "storage_bucket": "taskhub-b862c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49575258385:android:f129945993fa363b8284b0",
+        "android_client_info": {
+          "package_name": "com.example.task_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4wSJ99qsFyvZ9fvOVkC5u6uddbgwtxhk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
